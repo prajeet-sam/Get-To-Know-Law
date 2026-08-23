@@ -12,9 +12,6 @@ export interface SectionData {
 }
 
 export const bnsSectionsPart1: SectionData[] = [
-  // ============================================================
-  // CHAPTER I — PRELIMINARY (Sections 1–3)
-  // ============================================================
   {
     id: "bns-1",
     act_id: "act-bns",
@@ -58,9 +55,6 @@ export const bnsSectionsPart1: SectionData[] = [
     aliases: ["General explanations and expressions", "Interpretation clause"],
   },
 
-  // ============================================================
-  // CHAPTER II — OF PUNISHMENTS (Sections 4–13)
-  // ============================================================
   {
     id: "bns-4",
     act_id: "act-bns",
@@ -201,10 +195,7 @@ export const bnsSectionsPart1: SectionData[] = [
     keywords: ["enhanced punishment", "previous conviction", "recidivist", "repeat offender"],
     aliases: ["Enhanced punishment after previous conviction"],
   },
-
-  // ============================================================
   // CHAPTER III — GENERAL EXCEPTIONS (Sections 14–44)
-  // ============================================================
   {
     id: "bns-14",
     act_id: "act-bns",
@@ -641,10 +632,7 @@ export const bnsSectionsPart1: SectionData[] = [
     keywords: ["deadly assault", "innocent person", "risk", "private defence", "justified force"],
     aliases: ["Risk to bystander in self defence"],
   },
-
-  // ============================================================
   // CHAPTER IV — OF ABETMENT, CRIMINAL CONSPIRACY AND ATTEMPT (Sections 45–62)
-  // ============================================================
   {
     id: "bns-45",
     act_id: "act-bns",
@@ -897,10 +885,7 @@ export const bnsSectionsPart1: SectionData[] = [
     keywords: ["criminal conspiracy", "punishment", "death", "life imprisonment", "rigorous imprisonment", "abettor"],
     aliases: ["Conspiracy punishment"],
   },
-
-  // ============================================================
   // CHAPTER V — OFFENCES AGAINST WOMAN AND CHILD (Sections 63–99)
-  // ============================================================
   {
     id: "bns-63",
     act_id: "act-bns",
@@ -1419,10 +1404,7 @@ export const bnsSectionsPart1: SectionData[] = [
     keywords: ["buying child", "prostitution", "unlawful sexual intercourse", "child", "possession"],
     aliases: ["Buying child for prostitution"],
   },
-
-  // ============================================================
   // CHAPTER VI — OFFENCES AFFECTING THE HUMAN BODY (Section 100)
-  // ============================================================
   {
     id: "bns-100",
     act_id: "act-bns",

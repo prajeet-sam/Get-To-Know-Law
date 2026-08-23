@@ -9,7 +9,6 @@ export interface SectionRelationshipData {
 }
 
 export const sectionRelationships: SectionRelationshipData[] = [
-  // ===== GENERAL PROVISIONS =====
   {
     id: "rel-1",
     source_section_id: "ipc-2",
@@ -100,8 +99,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== PUBLIC ORDER OFFENCES =====
   {
     id: "rel-11",
     source_section_id: "ipc-141",
@@ -210,8 +207,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMES AGAINST PERSONS – OFFENCES AFFECTING LIFE =====
   {
     id: "rel-23",
     source_section_id: "ipc-299",
@@ -302,8 +297,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMES AGAINST PERSONS – HURT AND GRIEVOUS HURT =====
   {
     id: "rel-33",
     source_section_id: "ipc-321",
@@ -403,8 +396,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== WRONGFUL RESTRAINT AND CONFINEMENT =====
   {
     id: "rel-44",
     source_section_id: "ipc-339",
@@ -468,8 +459,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== ASSAULT AND CRIMINAL FORCE =====
   {
     id: "rel-51",
     source_section_id: "ipc-351",
@@ -533,8 +522,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== KIDNAPPING AND ABDUCTION =====
   {
     id: "rel-58",
     source_section_id: "ipc-359",
@@ -634,8 +621,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== RAPE AND SEXUAL OFFENCES =====
   {
     id: "rel-69",
     source_section_id: "ipc-375",
@@ -690,8 +675,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMES AGAINST PROPERTY – THEFT =====
   {
     id: "rel-75",
     source_section_id: "ipc-378",
@@ -728,8 +711,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== EXTORTION =====
   {
     id: "rel-79",
     source_section_id: "ipc-383",
@@ -757,8 +738,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== ROBBERY AND DACOITY =====
   {
     id: "rel-82",
     source_section_id: "ipc-390",
@@ -831,8 +810,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMINAL MISAPPROPRIATION AND BREACH OF TRUST =====
   {
     id: "rel-90",
     source_section_id: "ipc-403",
@@ -896,8 +873,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CHEATING =====
   {
     id: "rel-97",
     source_section_id: "ipc-415",
@@ -943,8 +918,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== MISCHIEF =====
   {
     id: "rel-102",
     source_section_id: "ipc-425",
@@ -990,8 +963,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMINAL TRESPASS =====
   {
     id: "rel-107",
     source_section_id: "ipc-441",
@@ -1037,8 +1008,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== FORGERY AND DOCUMENT OFFENCES =====
   {
     id: "rel-112",
     source_section_id: "ipc-463",
@@ -1138,8 +1107,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMES AGAINST WOMEN – CRUELTY =====
   {
     id: "rel-123",
     source_section_id: "ipc-498A",
@@ -1149,8 +1116,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMES AGAINST REPUTATION – DEFAMATION =====
   {
     id: "rel-124",
     source_section_id: "ipc-499",
@@ -1187,8 +1152,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMINAL INTIMIDATION AND INSULT =====
   {
     id: "rel-128",
     source_section_id: "ipc-503",
@@ -1261,8 +1224,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES AGAINST PUBLIC SERVANTS =====
   {
     id: "rel-136",
     source_section_id: "ipc-166",
@@ -1308,8 +1269,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CONTEMPT OF COURT =====
   {
     id: "rel-141",
     source_section_id: "ipc-228",
@@ -1319,8 +1278,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES RELATING TO ELECTIONS =====
   {
     id: "rel-142",
     source_section_id: "ipc-171B",
@@ -1330,8 +1287,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES AGAINST PUBLIC JUSTICE =====
   {
     id: "rel-143",
     source_section_id: "ipc-193",
@@ -1422,8 +1377,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES AGAINST STATE =====
   {
     id: "rel-153",
     source_section_id: "ipc-124A",
@@ -1451,8 +1404,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== HUSBAND AND WIFE RELATIONS =====
   {
     id: "rel-156",
     source_section_id: "ipc-493",
@@ -1498,8 +1449,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES AGAINST PUBLIC TRANQUILLITY – ADDITIONAL =====
   {
     id: "rel-161",
     source_section_id: "ipc-153",
@@ -1554,8 +1503,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== SLAVERY AND FORCED LABOUR =====
   {
     id: "rel-167",
     source_section_id: "ipc-370",
@@ -1583,8 +1530,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES AGAINST PROPERTY – ADDITIONAL =====
   {
     id: "rel-170",
     source_section_id: "ipc-379",
@@ -1684,8 +1629,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CHEATING ADDITIONAL MAPPINGS =====
   {
     id: "rel-181",
     source_section_id: "ipc-415",
@@ -1713,8 +1656,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== MISCHIEF ADDITIONAL MAPPINGS =====
   {
     id: "rel-184",
     source_section_id: "ipc-425",
@@ -1733,8 +1674,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMINAL TRESPASS ADDITIONAL MAPPINGS =====
   {
     id: "rel-186",
     source_section_id: "ipc-441",
@@ -1753,8 +1692,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== FORGERY ADDITIONAL MAPPINGS =====
   {
     id: "rel-188",
     source_section_id: "ipc-463",
@@ -1800,8 +1737,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRUELTY ADDITIONAL =====
   {
     id: "rel-193",
     source_section_id: "ipc-498A",
@@ -1811,8 +1746,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== DEFAMATION ADDITIONAL =====
   {
     id: "rel-194",
     source_section_id: "ipc-499",
@@ -1831,8 +1764,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== CRIMINAL INTIMIDATION ADDITIONAL =====
   {
     id: "rel-196",
     source_section_id: "ipc-503",
@@ -1878,8 +1809,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OBSCENITY AND RELIGIOUS OFFENCES =====
   {
     id: "rel-201",
     source_section_id: "ipc-292",
@@ -1934,8 +1863,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== OFFENCES AGAINST WOMEN – DOWRY DEATH =====
   {
     id: "rel-207",
     source_section_id: "ipc-304B",
@@ -1945,8 +1872,6 @@ export const sectionRelationships: SectionRelationshipData[] = [
     verified: true,
     source_url: "https://www.indiacode.nic.in",
   },
-
-  // ===== IMPORTATION OF GIRLS =====
   {
     id: "rel-208",
     source_section_id: "ipc-366A",

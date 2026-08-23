@@ -9,7 +9,6 @@ export interface ExampleData {
 }
 
 export const examples: ExampleData[] = [
-  // ===== MURDER =====
   {
     id: "ex-1",
     section_id: "ipc-302",
@@ -28,8 +27,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== CULPABLE HOMICIDE =====
   {
     id: "ex-3",
     section_id: "ipc-299",
@@ -48,8 +45,6 @@ export const examples: ExampleData[] = [
     difficulty: "advanced",
     verified: true,
   },
-
-  // ===== THEFT =====
   {
     id: "ex-5",
     section_id: "ipc-378",
@@ -77,8 +72,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== CHEATING =====
   {
     id: "ex-8",
     section_id: "ipc-420",
@@ -106,8 +99,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== CRIMINAL INTIMIDATION =====
   {
     id: "ex-11",
     section_id: "ipc-506",
@@ -126,8 +117,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== DEFAMATION =====
   {
     id: "ex-13",
     section_id: "ipc-499",
@@ -146,8 +135,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== HURT =====
   {
     id: "ex-15",
     section_id: "ipc-323",
@@ -175,8 +162,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== RAPE =====
   {
     id: "ex-18",
     section_id: "ipc-375",
@@ -195,8 +180,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== KIDNAPPING =====
   {
     id: "ex-20",
     section_id: "ipc-363",
@@ -215,8 +198,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== ROBBERY =====
   {
     id: "ex-22",
     section_id: "ipc-392",
@@ -235,8 +216,6 @@ export const examples: ExampleData[] = [
     difficulty: "beginner",
     verified: true,
   },
-
-  // ===== CRIMINAL BREACH OF TRUST =====
   {
     id: "ex-24",
     section_id: "ipc-406",
@@ -255,8 +234,6 @@ export const examples: ExampleData[] = [
     difficulty: "advanced",
     verified: true,
   },
-
-  // ===== FORGERY =====
   {
     id: "ex-26",
     section_id: "ipc-463",
@@ -275,8 +252,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== CRUELTY =====
   {
     id: "ex-28",
     section_id: "ipc-498A",
@@ -295,8 +270,6 @@ export const examples: ExampleData[] = [
     difficulty: "beginner",
     verified: true,
   },
-
-  // ===== STALKING =====
   {
     id: "ex-30",
     section_id: "ipc-354D",
@@ -315,8 +288,6 @@ export const examples: ExampleData[] = [
     difficulty: "beginner",
     verified: true,
   },
-
-  // ===== WRONGFUL RESTRAINT =====
   {
     id: "ex-32",
     section_id: "ipc-341",
@@ -335,8 +306,6 @@ export const examples: ExampleData[] = [
     difficulty: "beginner",
     verified: true,
   },
-
-  // ===== COMMON INTENTION =====
   {
     id: "ex-34",
     section_id: "ipc-34",
@@ -355,8 +324,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== CRIMINAL CONSPIRACY =====
   {
     id: "ex-36",
     section_id: "ipc-120A",
@@ -375,8 +342,6 @@ export const examples: ExampleData[] = [
     difficulty: "advanced",
     verified: true,
   },
-
-  // ===== NEGLIGENCE =====
   {
     id: "ex-38",
     section_id: "ipc-304A",
@@ -395,8 +360,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== RIOTING =====
   {
     id: "ex-40",
     section_id: "ipc-147",
@@ -415,8 +378,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== MISCHIEF =====
   {
     id: "ex-42",
     section_id: "ipc-425",
@@ -435,8 +396,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== EXTORTION =====
   {
     id: "ex-44",
     section_id: "ipc-383",
@@ -455,8 +414,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== DACOITY =====
   {
     id: "ex-46",
     section_id: "ipc-391",
@@ -475,8 +432,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== OBSCENITY =====
   {
     id: "ex-48",
     section_id: "ipc-294",
@@ -495,8 +450,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== RELIGIOUS OFFENCE =====
   {
     id: "ex-50",
     section_id: "ipc-295A",
@@ -515,8 +468,6 @@ export const examples: ExampleData[] = [
     difficulty: "intermediate",
     verified: true,
   },
-
-  // ===== ADDITIONAL EXAMPLES =====
   {
     id: "ex-52",
     section_id: "ipc-304B",
